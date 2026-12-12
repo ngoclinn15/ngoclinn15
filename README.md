@@ -1,18 +1,32 @@
-# Nguyễn Thị Ngọc Linh · Business Analyst
+![Nguyễn Thị Ngọc Linh · Business Analyst · Business Intelligence và Odoo ERP](https://raw.githubusercontent.com/ngoclinn15/ngoclinn15/main/profile-banner.svg)
 
-Mình làm việc với người dùng nghiệp vụ để hiểu họ cần quyết định điều gì, rồi cùng đội triển khai xác định quy trình, dữ liệu và tiêu chí nghiệm thu. Hai mảng mình đã tham gia là **Data Warehouse & BI** tại Mebisoft và **triển khai Odoo** tại BMS Technology.
+Mình là **Linh**, Business Analyst. Ở Mebisoft, mình cùng người dùng thống nhất cách tính chỉ tiêu và đối chiếu số liệu từ hệ thống nguồn đến dashboard Power BI. Ở BMS Technology, mình chuyển quy trình vận hành thành đặc tả và giao diện để đội triển khai Odoo cùng khách hàng kiểm thử.
 
-## Dự án
+## Hai dự án để khám phá
 
-| Dự án | Bài toán | Đóng góp của mình |
+### Data Warehouse & Business Intelligence
+*Mebisoft · 07–11/2026*
+
+Một hóa đơn đến hạn, một lead chuyển thành cơ hội hay một đơn mua còn chờ nhận đều đặt ra câu hỏi khác nhau cho báo cáo. Mình làm rõ các câu hỏi đó với ba nhóm **Finance, Marketing và Supply Chain**, viết đặc tả, ánh xạ dữ liệu SAP, CRM, Excel và hỗ trợ nghiệm thu trên Power BI.
+
+[Đọc về dự án BI](https://github.com/ngoclinn15/ngoclinn15/blob/main/PROJECTS.md#data-warehouse--bi) · [Xem ví dụ đối soát công nợ](https://github.com/ngoclinn15/ngoclinn15/blob/main/FINANCE.md)
+
+### Website phòng khám Hoàn Hảo
+*BMS Technology · 10–12/2025*
+
+Từ khảo sát vận hành phòng khám, mình thiết kế giao diện trên Figma, tùy chỉnh website bằng Odoo Website Builder và soạn hướng dẫn để nhân viên tự cập nhật nội dung sau bàn giao.
+
+[Mở bản thiết kế Figma ↗](https://www.figma.com/design/94K8ndPkR64ZYw9zFjaIyD/Untitled?node-id=0-1) · [Đọc về dự án phòng khám](https://github.com/ngoclinn15/ngoclinn15/blob/main/PROJECTS.md#website-phòng-khám-hoàn-hảo)
+
+## Các dự án khác
+
+- **[DOKO · ERP giáo dục](https://github.com/ngoclinn15/ngoclinn15/blob/main/PROJECTS.md#doko)** — Mô hình hóa quy trình nhân sự, điểm danh và quản lý học sinh trên Odoo. Mình thiết kế wireframe, hỗ trợ UAT và chuẩn bị tài liệu đào tạo.
+- **[Mekong · Sàn giao thương nông sản](https://github.com/ngoclinn15/ngoclinn15/blob/main/PROJECTS.md#sàn-giao-thương-nông-sản-mekong)** — Phối hợp cùng BA Lead viết yêu cầu, dựng wireframe và kiểm thử nền tảng B2B đa ngôn ngữ kết nối nhà cung cấp với bên mua.
+
+## Nền tảng & công cụ
+
+**Kinh tế số** · Đại học Nam Cần Thơ · 2022–2026
+
+| Phân tích nghiệp vụ | Thiết kế giải pháp | Kiểm tra dữ liệu |
 | --- | --- | --- |
-| [Data Warehouse & BI](./PROJECTS.md#data-warehouse--bi) | Báo cáo tài chính, marketing và chuỗi cung ứng từ SAP, CRM và Excel | Viết SRS, lập bảng ánh xạ dữ liệu, đối soát Power BI và hỗ trợ nghiệm thu |
-| [DOKO](./PROJECTS.md#doko) | Quản lý nhân sự, điểm danh, học sinh và phụ huynh trên Odoo | Mô hình hóa quy trình và dữ liệu, thiết kế wireframe, bàn giao tài liệu đào tạo |
-| [Website phòng khám Hoàn Hảo](./PROJECTS.md#website-phòng-khám-hoàn-hảo) · [Xem thiết kế website Hoàn Hảo trên Figma](https://www.figma.com/design/94K8ndPkR64ZYw9zFjaIyD/Untitled?node-id=0-1) | Xây dựng website để nhân viên phòng khám có thể tự cập nhật | Khảo sát vận hành, tùy chỉnh website trên Odoo và hướng dẫn sử dụng |
-| [Sàn giao thương nông sản Mekong](./PROJECTS.md#sàn-giao-thương-nông-sản-mekong) | Kết nối nhà cung cấp và bên mua trên nền tảng B2B đa ngôn ngữ | Phối hợp với BA Lead viết yêu cầu, thiết kế wireframe và hỗ trợ UAT |
-
-## Nền tảng
-
-Mình học **Kinh tế số tại Đại học Nam Cần Thơ (2022–2026)**. Trong công việc, mình dùng BPMN và ERD để mô tả quy trình và dữ liệu, Figma để trao đổi về giao diện, Excel và Power BI để kiểm tra số liệu. Mình cũng sử dụng SQL Server cho các truy vấn cơ bản.
-
-[Xem tài liệu dự án Finance](./FINANCE.md)
+| BRD, SRS, user story, UAT | BPMN, ERD, Figma | Excel, Power BI, SQL Server cơ bản |
