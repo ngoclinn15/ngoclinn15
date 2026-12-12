@@ -14,3 +14,5 @@ Mình làm việc với người dùng nghiệp vụ để hiểu họ cần quy
 ## Nền tảng
 
 Mình học **Kinh tế số tại Đại học Nam Cần Thơ (2022–2026)**. Trong công việc, mình dùng BPMN và ERD để mô tả quy trình và dữ liệu, Figma để trao đổi về giao diện, Excel và Power BI để kiểm tra số liệu. Mình cũng sử dụng SQL Server cho các truy vấn cơ bản.
+
+[Xem tài liệu dự án Finance](./FINANCE.md)
