@@ -22,11 +22,13 @@ DOKO đưa nghiệp vụ nhân sự, điểm danh, quản lý học sinh và ph�
 
 Trong giai đoạn nghiệm thu, mình làm rõ yêu cầu với lập trình viên, kiểm tra các vấn đề người dùng ghi nhận và chuẩn bị tài liệu đào tạo.
 
-## Website phòng khám
+## Website phòng khám Hoàn Hảo
 
 **BMS Technology · 10–12/2025 · Business Analyst**
 
 Mình khảo sát hoạt động của phòng khám, ghi nhận yêu cầu nội dung và tùy chỉnh website bằng Odoo Website Builder. Tài liệu bàn giao hướng dẫn nhân viên tự cập nhật nội dung sau triển khai.
+
+[Xem thiết kế website Hoàn Hảo trên Figma](https://www.figma.com/design/94K8ndPkR64ZYw9zFjaIyD/Untitled?node-id=0-1)
 
 ## Sàn giao thương nông sản Mekong
 
