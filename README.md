@@ -1,6 +1,10 @@
-![Nguyễn Thị Ngọc Linh · Business Analyst · Business Intelligence và Odoo ERP](https://raw.githubusercontent.com/ngoclinn15/ngoclinn15/main/profile-banner.svg)
+![Nguyễn Thị Ngọc Linh · Business Analyst](https://raw.githubusercontent.com/ngoclinn15/ngoclinn15/main/profile-banner.svg?v=2)
 
 Mình là **Linh**, Business Analyst. Ở Mebisoft, mình cùng người dùng thống nhất cách tính chỉ tiêu và đối chiếu số liệu từ hệ thống nguồn đến dashboard Power BI. Ở BMS Technology, mình chuyển quy trình vận hành thành đặc tả và giao diện để đội triển khai Odoo cùng khách hàng kiểm thử.
+
+## Công cụ mình sử dụng
+
+![Figma · Thiết kế giao diện | Draw.io · Sơ đồ BPMN, ERD | Trello · Theo dõi công việc | Power BI · Rà soát báo cáo | Excel · Đối soát dữ liệu | SQL Server · Truy vấn cơ bản](https://raw.githubusercontent.com/ngoclinn15/ngoclinn15/main/tools.svg)
 
 ## Hai dự án để khám phá
 
@@ -23,10 +27,8 @@ Từ khảo sát vận hành phòng khám, mình thiết kế giao diện trên 
 - **[DOKO · ERP giáo dục](https://github.com/ngoclinn15/ngoclinn15/blob/main/PROJECTS.md#doko)** — Mô hình hóa quy trình nhân sự, điểm danh và quản lý học sinh trên Odoo. Mình thiết kế wireframe, hỗ trợ UAT và chuẩn bị tài liệu đào tạo.
 - **[Mekong · Sàn giao thương nông sản](https://github.com/ngoclinn15/ngoclinn15/blob/main/PROJECTS.md#sàn-giao-thương-nông-sản-mekong)** — Phối hợp cùng BA Lead viết yêu cầu, dựng wireframe và kiểm thử nền tảng B2B đa ngôn ngữ kết nối nhà cung cấp với bên mua.
 
-## Nền tảng & công cụ
+## Nền tảng & kỹ năng
 
 **Kinh tế số** · Đại học Nam Cần Thơ · 2022–2026
 
-| Phân tích nghiệp vụ | Thiết kế giải pháp | Kiểm tra dữ liệu |
-| --- | --- | --- |
-| BRD, SRS, user story, UAT | BPMN, ERD, Figma | Excel, Power BI, SQL Server cơ bản |
+Mình viết BRD, SRS và user story, mô hình hóa quy trình bằng BPMN, mô tả quan hệ dữ liệu bằng ERD và hỗ trợ người dùng kiểm thử nghiệm thu (UAT).
